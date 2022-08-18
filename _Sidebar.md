@@ -1,6 +1,4 @@
-**Wiki**
-
-[Home](https://github.com/grupogita/ONOSP4-tutorial/wiki)
+[**HOME**](https://github.com/grupogita/ONOSP4-tutorial/wiki)
 
 **ONOS+P4 TUTORIAL**
 * [Description and general information](https://github.com/grupogita/ONOSP4-tutorial/wiki/ONOS-and-P4:-TUTORIAL)

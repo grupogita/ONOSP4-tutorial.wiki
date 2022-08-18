@@ -47,4 +47,4 @@ git pull origin advanced
 
 ## Exercises
 
- * Exercise 1: Approach to the platform
+ * [Exercise 1: Approach to the platform](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-Approach-to-the-platform)

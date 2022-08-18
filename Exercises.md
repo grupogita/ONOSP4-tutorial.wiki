@@ -1,0 +1,50 @@
+## Exercise 1: Approach to the platform
+This exercise provides an introduction to the tutorial environment. 
+
+Files that must be modified in this exercise:
+* topo.py located on the path GITA-P4/mininet/topo.py
+* main.p4 located on the path GITA-P4/p4src/main.p4
+* flows file located on the path GITA-P4/p4src/flows
+
+### Topology and Mininet
+The exercise requires the creation of two links between two devices (H1 - H2) and one switch (SW), the following diagram shows the resulting topology:
+
+<center>
+
+![](https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/topology.png)
+
+</center>
+
+The first task to perform is to edit the file “topo.py” and the instructions can be found in the file with the comment code _”TO DO”_. 
+
+After the previous step you can check that the topology was created correctly using the following commands:
+The first task to perform is to edit the file “topo.py” and the instructions can be found in the file with the comment code ”TO DO”. 
+
+After the previous step you can check that the topology was created correctly using the following commands:
+* `make p4-build`
+* `make start`
+* `make mn-log`
+
+> NOTE: Although the p4 file has not yet been edited, the command `make p4-build` is necessary because the command `make start` uses it to create the switch s1.
+
+At the end of the last command, CLI output is expected to look like the following screenshot, the highlighted line indicates that the topology was successfully created with mininet:
+
+![](https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/code1.png)
+
+Another way to check that the topology was successfully created isto use the command `make mn-cli` to enter the mininet CLI and use the `net` command to visualize the topology currently running on Mininet. You would expect an CLI output similar to the following screenshot:
+
+![](https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/code2.png)
+
+> NOTE: Since the p4 program has not been modified, the ping between h1 and h2 is not successful yet.
+
+### P4 program
+
+For the purpose of this exercise the P4 program is simple and indicates that all traffic coming in on port 1 goes out on port 2 and the same way when the traffic is coming in on port 2 goes out on port 1. 
+
+The performance of the P4 program is based on the action table. In this case, there is simply an instruction that depending on the input and destination parameter has an action. At this point it is not used because there is no “flow” to send or receive, this will be done in the next section of this exercise.
+
+It is necessary to be familiar with the structure of the file that contains the P4 program (main.p4) and how it works, the following figure shows graphically the operation and interaction of the parts which make up the program:
+
+![](https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/P4ProgramArchitecture.png)
+
+The second task is to modify the file "main.p4" and the instructions can be found in the file with the comment code _”TO DO”_. The objective is to emit an ipv4 packet by modifying the identification of the packet headers in the Deparser section of the P4 program.

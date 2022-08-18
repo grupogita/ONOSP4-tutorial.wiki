@@ -19,3 +19,5 @@ The architecture of the proposed environment is composed of several Docker conta
 * **SSHPass (SSHPASS_IMG):** Utility designed to run SSH using the "keyboard-interactive" password authentication mode, ensuring that the password is actually issued by a keyboard-interactive user.
 
 The following diagram displays a graphical view of the containers described above, showing the systems on which they are supported and the interaction of each of the containers with the client.
+
+# _**missing image**_

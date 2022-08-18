@@ -1,4 +1,3 @@
-## Exercise 1: Approach to the platform
 This exercise provides an introduction to the tutorial environment. 
 
 Files that must be modified in this exercise:

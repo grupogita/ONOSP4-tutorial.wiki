@@ -1,6 +1,5 @@
-[**HOME**](https://github.com/grupogita/ONOSP4-tutorial/wiki)
-
 **ONOS+P4 TUTORIAL**
+* [**HOME**](https://github.com/grupogita/ONOSP4-tutorial/wiki)
 * [Description and general information](https://github.com/grupogita/ONOSP4-tutorial/wiki/ONOS-and-P4:-TUTORIAL)
 * [Docker dependencies](https://github.com/grupogita/ONOSP4-tutorial/wiki/Docker-dependencies)
 

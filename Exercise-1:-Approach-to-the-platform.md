@@ -26,7 +26,7 @@ After the previous step you can check that the topology was created correctly us
 
 > NOTE: Although the p4 file has not yet been edited, the command `make p4-build` is necessary because the command `make start` uses it to create the switch s1.
 
-At the end of the last command, the CLI output is expected to look like the following code block, line 15 indicates that the topology was successfully created with mininet (on console you can find a lightning bolt emoticon between s1 and stratum_bmv2):
+At the end of the last command, the CLI output is expected to look like the following code block, line 15 indicates that the topology was successfully created with mininet (on console you can find a lightning bolt emoticon between `s1` and `stratum_bmv2`):
 
 ~~~
 1  docker logs -f mininet

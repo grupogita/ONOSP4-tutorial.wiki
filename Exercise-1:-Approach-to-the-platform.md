@@ -28,11 +28,38 @@ After the previous step you can check that the topology was created correctly us
 
 At the end of the last command, CLI output is expected to look like the following screenshot, the highlighted line indicates that the topology was successfully created with mininet:
 
-![](https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/code1.png)
+~~~
+docker logs -f mininet
+*** Error setting resource limits. Mininet's performance may be affected
+*** Creating network
+*** Adding hosts:
+
+*** Adding switches:
+s1
+*** Adding links:
+
+*** Configuring hosts
+
+*** Starting controller
+
+*** Starting 1 switches
+s1 stratum_bmv2 @ 50001
+
+*** Starting CLI
+~~~ 
 
 Another way to check that the topology was successfully created isto use the command `make mn-cli` to enter the mininet CLI and use the `net` command to visualize the topology currently running on Mininet. You would expect an CLI output similar to the following screenshot:
 
-![](https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/code2.png)
+~~~ 
+*** Attaching to Mininet CLI...
+*** To detach press Ctrl-D (Mininet will keep running)
+*WARNING: The NGSDN_TOPO_PY variable is not set. Defaulting to a blank sting.
+mininet> net
+h1 h1-eth0: s1-eth1
+h2 h2-eth0: s1-eth2
+s1 1o: s1-eth1:h1-eth0 s1-eth2:h2-eth0
+mininet>
+~~~ 
 
 > NOTE: Since the p4 program has not been modified, the ping between h1 and h2 is not successful yet.
 

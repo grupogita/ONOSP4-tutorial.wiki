@@ -47,7 +47,7 @@ git pull origin advanced
 
 ## Exercises
 
-Before starting with the proposed exercises, the `make deps` command must be executed. This command pulls and installs the necessary docker container dependencies for the simulation environment. 
+Before starting with the proposed exercises, the `make deps` command must be executed. This command pulls and installs the necessary docker container dependencies for the test environment. 
 
 > NOTE: Information about containers can be found in [Docker dependencies](https://github.com/grupogita/ONOSP4-tutorial/wiki/Docker-dependencies).
 

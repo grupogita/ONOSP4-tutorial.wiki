@@ -49,6 +49,6 @@ git pull origin advanced
 
 Before starting with the proposed exercises, the `make deps` command must be executed. This command pulls and installs the necessary docker container dependencies for the test environment. 
 
-> NOTE: Information about containers can be found in [Docker dependencies](https://github.com/grupogita/ONOSP4-tutorial/wiki/Docker-dependencies).
+> NOTE: Information about containers can be found in [Docker dependencies](https://github.com/grupogita/ONOSP4-tutorial/wiki/Docker-dependencies), within the dependencies that the command `make deps` pulls there is not the dependency related to the container docker _`PTF tests for ONOS fabric.p4`_, however this container is already in the repository.
 
  * [Exercise 1: Approach to the platform](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-Approach-to-the-platform)

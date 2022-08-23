@@ -26,39 +26,39 @@ After the previous step you can check that the topology was created correctly us
 
 > NOTE: Although the p4 file has not yet been edited, the command `make p4-build` is necessary because the command `make start` uses it to create the switch s1.
 
-At the end of the last command, CLI output is expected to look like the following screenshot, the highlighted line indicates that the topology was successfully created with mininet:
+At the end of the last command, the CLI output is expected to look like the following code block, line 15 indicates that the topology was successfully created with mininet (on console you can find a lightning bolt emoticon between s1 and stratum_bmv2):
 
 ~~~
-docker logs -f mininet
-*** Error setting resource limits. Mininet's performance may be affected
-*** Creating network
-*** Adding hosts:
-
-*** Adding switches:
-s1
-*** Adding links:
-
-*** Configuring hosts
-
-*** Starting controller
-
-*** Starting 1 switches
-s1 stratum_bmv2 @ 50001
-
-*** Starting CLI
+1  docker logs -f mininet
+2  *** Error setting resource limits. Mininet's performance may be affected
+3  *** Creating network
+4  *** Adding hosts:
+5
+6  *** Adding switches:
+7  s1
+8  *** Adding links:
+9
+10 *** Configuring hosts
+11
+12 *** Starting controller
+13
+14 *** Starting 1 switches
+15 s1 stratum_bmv2 @ 50001
+16
+17 *** Starting CLI
 ~~~ 
 
-Another way to check that the topology was successfully created isto use the command `make mn-cli` to enter the mininet CLI and use the `net` command to visualize the topology currently running on Mininet. You would expect an CLI output similar to the following screenshot:
+Another way to check that the topology was successfully created isto use the command `make mn-cli` to enter the mininet CLI and use the `net` command to visualize the topology currently running on Mininet. You would expect an CLI output similar to the following code block:
 
 ~~~ 
-*** Attaching to Mininet CLI...
-*** To detach press Ctrl-D (Mininet will keep running)
-*WARNING: The NGSDN_TOPO_PY variable is not set. Defaulting to a blank sting.
-mininet> net
-h1 h1-eth0: s1-eth1
-h2 h2-eth0: s1-eth2
-s1 1o: s1-eth1:h1-eth0 s1-eth2:h2-eth0
-mininet>
+1 *** Attaching to Mininet CLI...
+2 *** To detach press Ctrl-D (Mininet will keep running)
+3 *WARNING: The NGSDN_TOPO_PY variable is not set. Defaulting to a blank sting.
+4 mininet> net
+5 h1 h1-eth0: s1-eth1
+6 h2 h2-eth0: s1-eth2
+7 s1 1o: s1-eth1:h1-eth0 s1-eth2:h2-eth0
+8 mininet>
 ~~~ 
 
 > NOTE: Since the p4 program has not been modified, the ping between h1 and h2 is not successful yet.

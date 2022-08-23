@@ -20,10 +20,10 @@ Subsequently, you must clone the following repository:
 git clone https://github.com/grupogita/ONOSP4-tutorial.git
 ```
 
-Once the GITA-P4 repository has been cloned, you can update its contents as follows:
+Once the ONOSP4-tutorial repository has been cloned, you can update its contents as follows:
 
 ```
-cd GITA-P4
+cd ONOSP4-tutorial
 git pull origin advanced
 ```
 

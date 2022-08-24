@@ -73,4 +73,4 @@ It is necessary to be familiar with the structure of the file that contains the 
 
 ![](https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/P4ProgramArchitecture.png)
 
-The second task is to modify the file "main.p4" and the instructions can be found in the file with the comment code _”TO DO”_. The objective is to emit an ipv4 packet by modifying the identification of the packet headers in the Deparser section of the P4 program.
+The second task is to modify the file "main.p4" and the instructions can be found in the file with the comment code _”TO DO”_. The objective is to emit an ipv4 packet by modifying the Deparser section of the P4 program.

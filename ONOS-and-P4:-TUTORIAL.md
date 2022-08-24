@@ -10,6 +10,7 @@ Once you have the necessary software, you will need to install the following dep
 * python3
 * git
 * curl
+* Postman
 * Some code editor (optional)
 
 During the process, you will write or modify code in different languages such as: P4, Java and Python. Although it is not mandatory to use any code editor, it is recommended to use the one of your preference. Some options are sublime text, atom or visual studio.

@@ -25,7 +25,7 @@ Once the ONOSP4-tutorial repository has been cloned, you can update its contents
 
 ```
 cd ONOSP4-tutorial
-git pull origin advanced
+git pull origin main
 ```
 
 ## Make commands

@@ -20,8 +20,6 @@ The architecture of the proposed environment is composed of several Docker conta
 
 The following diagram displays a graphical view of the containers described above, showing the systems on which they are supported and the interaction of each of the containers with the client.
 
-<center>
-
-![](https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/dockerDependencies.png)
-
-</center>
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/DockerDependencies.png" />
+</p>

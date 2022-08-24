@@ -8,11 +8,9 @@ Files that must be modified in this exercise:
 ### Topology and Mininet
 The exercise requires the creation of two links between two devices (H1 - H2) and one switch (SW), the following diagram shows the resulting topology:
 
-<center>
-
-![](https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/topology.png)
-
-</center>
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/topology.png" />
+</p>
 
 The first task to perform is to edit the file “topo.py” and the instructions can be found in the file with the comment code _”TO DO”_. 
 
@@ -73,6 +71,8 @@ The performance of the P4 program is based on the action table. In this case, th
 
 It is necessary to be familiar with the structure of the file that contains the P4 program (main.p4) and how it works, the following figure shows graphically the operation and interaction of the parts which make up the program:
 
-![](https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/P4ProgramArchitecture.png)
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/P4ProgramArchitecture.png" />
+</p>
 
 The second task is to modify the file "main.p4" and the instructions can be found in the file with the comment code _”TO DO”_. The objective is to emit an ipv4 packet by modifying the Deparser section of the P4 program.

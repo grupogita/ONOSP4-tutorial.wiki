@@ -22,6 +22,7 @@ After the previous step you can check that the topology was created correctly us
 > NOTES: 
 > * The `make app-build` command in addition to building the ONOS pipeline includes `make p4-build`. This is why it is not necessary to use the make p4-build command directly.
 > * Although the p4 file has not yet been edited, is necessary build the p4 program because the command `make start` uses it to create the switch s1.
+> * The file topo.py must have all the access permissions to allow its execution from the `make start` command, use `chmod 777 topo.py` before executing the `make start` command.
 
 At the end of the last command, the CLI output is expected to look like the following code block, line 15 indicates that the topology was successfully created with mininet (on console you can find a lightning bolt emoticon between `s1` and `stratum_bmv2`):
 

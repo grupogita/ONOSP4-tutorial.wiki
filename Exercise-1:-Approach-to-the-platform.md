@@ -9,7 +9,7 @@ Files that must be modified in this exercise:
 The exercise requires the creation of two links between two devices (H1 - H2) and one switch (SW), the following diagram shows the resulting topology:
 
 <p align="center">
-  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/topology.png" />
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Topology_1.png" />
 </p>
 
 The first task to perform is to edit the file “topo.py” and the instructions can be found in the file with the comment code _”TO DO”_. 

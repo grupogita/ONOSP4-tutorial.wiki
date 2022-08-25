@@ -15,9 +15,6 @@ The exercise requires the creation of two links between two devices (H1 - H2) an
 The first task to perform is to edit the file “topo.py” and the instructions can be found in the file with the comment code _”TO DO”_. 
 
 After the previous step you can check that the topology was created correctly using the following commands:
-The first task to perform is to edit the file “topo.py” and the instructions can be found in the file with the comment code ”TO DO”. 
-
-After the previous step you can check that the topology was created correctly using the following commands:
 * `make app-build`
 * `make start`
 * `make mn-log`

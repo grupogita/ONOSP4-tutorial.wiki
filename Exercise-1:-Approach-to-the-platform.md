@@ -97,15 +97,19 @@ ONOS has documentation for each of the functions available as REST API, this doc
 2. Select "flow/{deviceId}" which will allow posting a flow through a device by its ID.
 3. In the "device Id" field, select the name and ID of the switch displayed in the GUI.
 4. In the "appId" field, set the default indicator to 0.
-5. The documentation provides an example flow used as a reference to generate the CURL for use by POSTMAN. Click on the yellow box on the right side to use the example flow.
+5. The documentation provides an example flow used as a reference to generate the CURL for use by Postman. Click on the yellow box on the right side to use the example flow.
 6. Click on the "Try it out" button and copy the generated segment titled "Curl".
 
-POSTMAN will be used as an intermediary to manage and send the flows, it will communicate through REST API with the controller and the ONOS GUI, which is why the previous process is necessary to obtain the CURL characteristic of the switch.
+Postman will be used as an intermediary to manage and send the flows, it will communicate through REST API with the controller and the ONOS GUI, which is why the previous process is necessary to obtain the CURL characteristic of the switch. Follow the next steps:
 
-1. Start POSTMAN
+1. Start Postman
 2. Click on "import" and select raw text.
 3. Paste the CURL generated from the ONOS documentation and import it.
 
 > NOTE: The process to obtain the CURL from the ONOS documentation is performed once for each switch.
 
-From now it is possible to manipulate the device(in this case the switch initially created with mininet) from POSTMAN for the flows injection. The third task requires the modification of the file "flows", which contains the structure of the P4 flows to be sent to the switch through POSTMAN and the instructions can be found in the file with the comment code _”TO DO”_.
+From now it is possible to manipulate the device(in this case the switch initially created with mininet) from Postman for the flow injection. The third task requires the modification of the file "flows", which contains the structure of the P4 flows to be sent to the switch through Postman and the instructions can be found in the file with the comment code _”TO DO”_.
+
+The postman authentication method must be modified to allow the sending of flows, for this purpose, in the "Authentication" section, select "Basic Auth" as the authentication method with the credentials used for the GUI. After that, you can modify in the "body" section the desired flow, copy and paste the flow structure found in the "flows" file and finally press the "send" button to send the flow to the switch.
+
+> NOTE: In the flows file there are two flow structures, differentiate them and send them one by one, that is repeat the process of modifying the "body".

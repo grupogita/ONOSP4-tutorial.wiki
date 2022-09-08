@@ -114,6 +114,6 @@ The postman authentication method must be modified to allow the sending of flows
 
 > NOTE: In the flows file there are two flow structures, differentiate them and send them one by one, that is repeat the process of modifying the "body".
 
-Now a successful ping can be performed from the mininet CLI using the following commands:
+Now a successful ping can be performed from the mininet CLI using the following commands from the home CLI:
 * `make mn-cli`
 * `h1 ping h2`

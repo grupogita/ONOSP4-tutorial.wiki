@@ -113,3 +113,7 @@ From now it is possible to manipulate the device(in this case the switch initial
 The postman authentication method must be modified to allow the sending of flows, for this purpose, in the "Authentication" section, select "Basic Auth" as the authentication method with the credentials used for the GUI. After that, you can modify in the "body" section the desired flow, copy and paste the flow structure found in the "flows" file and finally press the "send" button to send the flow to the switch.
 
 > NOTE: In the flows file there are two flow structures, differentiate them and send them one by one, that is repeat the process of modifying the "body".
+
+Now a successful ping can be performed from the mininet CLI using the following commands:
+* `make mn-cli`
+* `h1 ping h2`

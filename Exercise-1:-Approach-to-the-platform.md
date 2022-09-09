@@ -91,7 +91,7 @@ To access the graphical interface of the ONOS application, open a web browser wi
 > * user: onos
 > * password: rocks
 
-ONOS has documentation for each of the functions available as REST API, this documentation is used for the flow-application. In the browser of preference enter the following address `http://<controller IP>:8181/onos/v1/ `(keeping the credentials and the value for `controller IP` used for the GUI) and follow the next steps:
+ONOS has documentation for each of the functions available as REST API, this documentation is used for the flow-application. In the browser of preference enter the following address `http://<controller IP>:8181/onos/v1/docs/`(keeping the credentials and the value for `controller IP` used for the GUI) and follow the next steps:
 
 1. Go to "flows: Query and program flow rules".
 2. Select "flow/{deviceId}" which will allow posting a flow through a device by its ID.

@@ -1,9 +1,9 @@
 ## Introduction
 
 ## Required software and dependencies
-To start the tutorial, you will need to have some Linux distribution installed, either through a virtual machine (such as virtualbox) or natively. Before starting, check that your system has at least 4 GB of RAM. 
+To start the tutorial, you will need to have some Linux distribution installed, either through a virtual machine or natively. Before starting, check that your system has at least 4 GB of RAM. 
 
-Once you have the necessary software, you will need to install the following dependencies:
+Once you have the necessary software, you will need to instal the following dependencies:
 * docker
 * docker-compose
 * make
@@ -13,7 +13,7 @@ Once you have the necessary software, you will need to install the following dep
 * Postman
 * Some code editor (optional)
 
-During the process, you will write or modify code in different languages such as: P4, Java and Python. Although it is not mandatory to use any code editor, it is recommended to use the one of your preference. Some options are sublime text, atom or visual studio.
+During the process, you will write or modify code in different languages such as: P4, Java and Python. Although it is not mandatory to use a code editor, it is recommended to use the one of your preference. Some options are sublime text, atom or visual studio.
 
 Subsequently, you must clone the following repository:
 
@@ -21,7 +21,7 @@ Subsequently, you must clone the following repository:
 git clone https://github.com/grupogita/ONOSP4-tutorial.git
 ```
 
-Once the ONOSP4-tutorial repository has been cloned, you can update its contents as follows:
+Once the ONOSP4-tutorial repository has been cloned, you can update its contents as follows in order to get fixes or new functionalities that we might provide:
 
 ```
 cd ONOSP4-tutorial
@@ -29,6 +29,8 @@ git pull origin main
 ```
 
 ## Make commands
+
+The code available in the git repository contains a makefile that automatizes several frequent taks of the development process. You can find below a list of these commands, with a brief description of their usage.
 
 | Command | Description |
 | ------------- | ------------- |
@@ -48,8 +50,8 @@ git pull origin main
 
 ## Exercises
 
-Before starting with the proposed exercises, the `make deps` command must be executed. This command pulls and installs the necessary docker container dependencies for the test environment. 
+Before starting with the proposed exercises, and as a final setup step of the development environment, the `make deps` command must be executed. This command pulls and installs the necessary docker container dependencies (e.g. the images for the specific containers).
 
-> NOTE: Information about containers can be found in [Docker dependencies](https://github.com/grupogita/ONOSP4-tutorial/wiki/Docker-dependencies), within the dependencies that the command `make deps` pulls there is not the dependency related to the container docker _`PTF tests for ONOS fabric.p4`_, however this container is already in the repository.
+> NOTE: Information about the containers involved in this tutorial can be found in [Docker dependencies](https://github.com/grupogita/ONOSP4-tutorial/wiki/Docker-dependencies). Within the dependencies the command `make deps` pulls there is not the dependency related to the container docker _`PTF tests for ONOS fabric.p4`_. However this container is already in the repository.
 
  * [Exercise 1: Approach to the platform](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-Approach-to-the-platform)

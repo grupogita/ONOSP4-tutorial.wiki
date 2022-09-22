@@ -6,7 +6,7 @@ GITA presents the process of deploying test environment to execute different tut
 * [Docker dependencies](https://github.com/grupogita/ONOSP4-tutorial/wiki/Docker-dependencies)
 
 * **Exercises**
-  * [Exercise 1: Approach to the platform](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-Approach-to-the-platform)
+  * [Exercise 1: First approach to the P4 development process](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-First-approach-to-the-P4-development-process)
 
 ### Credits
 Some parts of this tutorial are based on ideas contained in the [NG-SDN Tutorial](https://github.com/opennetworkinglab/ngsdn-tutorial)

@@ -7,3 +7,12 @@ GITA presents the process of deploying test environment to execute different tut
 
 * **Exercises**
   * [Exercise 1: Approach to the platform](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-Approach-to-the-platform)
+
+### Credits
+Some parts of this tutorial are based on ideas contained in the [NG-SDN Tutorial](https://github.com/opennetworkinglab/ngsdn-tutorial)
+This work has been developed by several members of the GITA research group:
+
+* Santiago Taborda (santiago.tabordae@udea.edu.co)
+* Natalia Pérez (natalia.perezp@udea.edu.co)
+* Christian Garzón (christianc.garzon@udea.edu.co)
+* Sergio Gutiérrez (saguti@unal.edu.co)

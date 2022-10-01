@@ -110,12 +110,36 @@ To access the graphical user interface of the ONOS application, open a web brows
 
 One of the ways to interact with the ONOS controller is via its REST API. This interface is documented in detail and from the documentation page itself  enables the interaction with the controller. In the browser of preference, enter the following address `http://<controller IP>:8181/onos/v1/docs/`(keeping the credentials and the value for `controller IP` used for the GUI) and follow the next steps:
 
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise1_LOGIN.png" />
+</p>
+
+
 1. Go to "flows: Query and program flow rules" link.
+
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_Flows.png" />
+</p>
+
 2. Select "flow/{deviceId}" link which will allow you to post a message to create a flow entry in a device by its ID.
 3. In the "device Id" field, enter the switch ID. If you are not sure about this value, you can go to the "devices" section in order to find it out.
 4. In the "appId" field, set the default indicator to 0.
+
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_CURL_APPID.png" />
+</p>
+
 5. The documentation provides an example flow entry used as a reference to generate the CURL command to be used directly on the operating system shell or through a REST client such as Postman. Click on the yellow box on the right side to use the example flow.
+
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_CURL_CLICK.png" />
+</p>
+
 6. Click on the "Try it out" button and copy the generated segment titled "Curl".
+
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_CURL_TRYOUT.png" />
+</p>
 
 > Note: Check the Response Code value in order to verify if the invocation was sucessful. It should return a 2XX code. Otherwise, there was an error invoking the command. In this case, you have to check the Response Body and Response header fields to look for the error.
 
@@ -125,11 +149,25 @@ One of the ways to interact with the ONOS controller is via its REST API. This i
 2. Click on "import" and select raw text.
 3. Paste the CURL generated from the ONOS documentation and import it.
 
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_POSTMAN_RAWTEXT.png" />
+</p>
+
 > NOTE: The process to obtain the CURL from the ONOS documentation is performed once for each switch.
 
 From now it is possible to manipulate the device (in this case the switch initially created with mininet) from Postman for the flow injection. The third task requires the modification of the file "flows" locate at the p4src folder. This file contains the structure of the REST commands that will create the entries for the action table. This file contains some _”TO-DO”_ indicating information that must be provided when modifying the code of these commands.
 
-The Postman authentication method must be modified in order to be able to post commands to the switch. For this purpose, in the "Authentication" section, select "Basic Auth" as the authentication method with the credentials used to access the ONOS GUI. After that, you can modify in the "body" section the desired REST command. Copy and paste the REST commands in the "flows" file and finally press the "send" button to send the REST command to the switch via the POST method.
+The Postman authentication method must be modified in order to be able to post commands to the switch. For this purpose, in the "Authentication" section, select "Basic Auth" as the authentication method with the credentials used to access the ONOS GUI. 
+
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_POSTMAN_AUTH.png" />
+</p>
+
+After that, you can modify in the "body" section the desired REST command. Copy and paste the REST commands in the "flows" file and finally press the "send" button to send the REST command to the switch via the POST method.
+
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_POSTMAN_BODY.png" />
+</p>
 
 > NOTE: In the flows file there are two flow structures. Differentiate them and send them one by one. That is, repeat the process of modifying the "body".
 

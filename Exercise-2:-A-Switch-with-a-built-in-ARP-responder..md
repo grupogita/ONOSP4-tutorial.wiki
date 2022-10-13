@@ -1,0 +1,1 @@
+In this exercise, you will go one step further by implementing a network function within the switch. In this case, you will make your switch capable to respond ARP requests by itself, provided that it contains static information to proceed.

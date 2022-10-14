@@ -15,44 +15,53 @@ In order to compile stratum_bmv2 and p4c, some Operating Systems are required. U
 
 Although this development environment is not intended to be based on docker images, there are two particular cases which at the time of writing this tutorial still rely on this approach. See below the further explanation.
 
+Note: The prompt indicates what privileges you require to execute the comand. $ means that the command may be executed as regular user. # means that the commands needs to be executed with root privileges.
+
 ### Installing protobuf
-protobuf library is a prerequisite to build p4c. The followings steps are required to build protobuf from sources:
+protobuf library is a prerequisite to build p4c. For this tutorial, we specifically validated the 3.18.1 version. Hence, this has to be taken into account when checking the code.The followings steps are required to build protobuf from sources:
 
 * Clone the repository
 
-`git clone https://github.com/protocolbuffers/protobuf`
+`$ git clone --depth=1 -b v3.18.1 https://github.com/google/protobuf.git`
 
 * Update the code:
 
-`git submodule update --init --recursive`
+`$ cd protobuf; git submodule update --init --recursive`
 
 * Configure the sources:
 
-`mkdir build; cd build; cmake ..`
+`$ ./autogen.sh; ./configure`
 
 * Compile:
 
-`make -j 2`
+`$ make -j 2`
+
+Note: the -j2 option indicates to make to proceed with two processes in parallel. This helps to accelerate the compilation process.
 
 * Install the sources (By default, they will be installed at /usr/local prefix):
 
-`sudo make install`
+`# make install`
+
+
+* Update the Operating System cache of libraries:
+
+`# ldconfig -v`
 
 ### Installing p4c
 After installing protobuf, proceed to install the P4 compiler. This installation procedure is based on the indications contained in [p4c github repository.](https://github.com/p4lang/p4c).
 
 * Clone the repository: 
 
-`git clone https://github.com/p4lang/p4c`
+`$ git clone https://github.com/p4lang/p4c`
 
 * Update the code: 
 
-`git submodule update --init --recursive`
+`$ git submodule update --init --recursive`
 
 * Compile:
 
-`make -j 2`
+`$ make -j 2`
 
 * Install the sources (By default, they will be installed at /usr/local prefix):
 
-`sudo make install`
+`# make install`

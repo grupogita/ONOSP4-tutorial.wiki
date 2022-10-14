@@ -9,7 +9,7 @@ In addition to this setup which follows a line similar to the one used in other 
 
 * [Configuration of a development environment with standalone processes](https://github.com/grupogita/ONOSP4-tutorial/wiki/Configuration-of-a-development-environment-with-standalone-processes)
 
-* **Exercises**
+### Exercises
 We have developed a set of exercises which allow to get familiar with P4 programming environment. Keep in touch for new challenges and exercises
 
   * [Exercise 1: First approach to the P4 development process](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-First-approach-to-the-P4-development-process)

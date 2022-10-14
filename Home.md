@@ -7,6 +7,8 @@ Welcome to the ONOSP4-tutorial wiki!
 
 In addition to this setup which follows a line similar to the one used in other tutorials, with an environment based on docker containers, we also provide a guide for the full configuration of an environment with mininet and stratum_bmv2 switch running as operating systems and integrated with ONOS
 
+* [Configuration of a development environment with standalone processes](https://github.com/grupogita/ONOSP4-tutorial/wiki/Configuration-of-a-development-environment-with-standalone-processes)
+
 * **Exercises**
 We have developed a set of exercises which allow to get familiar with P4 programming environment. Keep in touch for new challenges and exercises
 

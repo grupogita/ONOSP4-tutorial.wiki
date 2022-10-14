@@ -19,18 +19,23 @@ Although this development environment is not intended to be based on docker imag
 protobuf library is a prerequisite to build p4c. The followings steps are required to build protobuf from sources:
 
 * Clone the repository
+
 `git clone https://github.com/protocolbuffers/protobuf`
 
 * Update the code:
+
 `git submodule update --init --recursive`
 
 * Configure the sources:
+
 `mkdir build; cd build; cmake ..`
 
 * Compile:
+
 `make -j 2`
 
 * Install the sources (By default, they will be installed at /usr/local prefix):
+
 `sudo make install`
 
 ### Installing p4c
@@ -41,10 +46,13 @@ After installing protobuf, proceed to install the P4 compiler. This installation
 `git clone https://github.com/p4lang/p4c`
 
 * Update the code: 
+
 `git submodule update --init --recursive`
 
 * Compile:
+
 `make -j 2`
 
 * Install the sources (By default, they will be installed at /usr/local prefix):
+
 `sudo make install`

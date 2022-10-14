@@ -15,7 +15,7 @@ In order to compile stratum_bmv2 and p4c, some Operating Systems are required. U
 
 Although this development environment is not intended to be based on docker images, there are two particular cases which at the time of writing this tutorial still rely on this approach. See below the further explanation.
 
-Note: The prompt indicates what privileges you require to execute the comand. $ means that the command may be executed as regular user. # means that the commands needs to be executed with root privileges.
+Note: The prompt indicates what privileges you require to execute the comand. **$** means that the command may be executed as regular user. **#** means that the commands needs to be executed with root privileges.
 
 ### Installing protobuf
 protobuf library is a prerequisite to build p4c. For this tutorial, we specifically validated the 3.18.1 version. Hence, this has to be taken into account when checking the code.The followings steps are required to build protobuf from sources:

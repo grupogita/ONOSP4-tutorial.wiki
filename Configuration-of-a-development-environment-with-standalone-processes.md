@@ -65,3 +65,33 @@ After installing protobuf, proceed to install the P4 compiler. This installation
 * Install the sources (By default, they will be installed at /usr/local prefix):
 
 `# make install`
+
+### Installing stratum bmv2
+After installing p4c, then the stratum bmv2 switch can be installed. The installation procedure is based on the instructions contained at the [Stratum repository](https://github.com/stratum/stratum of stratum depends on a docker image). 
+
+* Enroll your operating system user in the docker group
+
+`# usermod -aG docker $USER`
+
+Note: $USER is an environment variable which contains the username of your current user. After performing this step, you need to log out and log in again.
+
+* Init and execute the development environment
+
+`$ cd stratum; ./setup_dev_env.sh`
+
+This procedure inits a docker image where the compilation of stratum bmv2 is performed. Just wait for the completion of this step. When completing, you will be within the environment of the docker image where the compilation will be performed.
+
+* Build the stratum bmv2 component
+
+Stratum bmv2 uses the bazel framework.
+
+`$ bazel build //stratum/hal/bin/bmv2:stratum_bmv2_deb`
+
+After the building process finishes, a deb package is generated. Hence, you can either run the stratum_bmv2 switch within the docker image, or you can install it in the base Operating System. In this tutorial we follow the same approach.
+
+`# apt-get update
+ # apt-get install -y --reinstall ./stratum_bmv2_deb.deb
+ $ stratum_bmv2 \
+    -chassis_config_file=/etc/stratum/chassis_config.pb.txt \
+    -bmv2_log_level=debug
+`

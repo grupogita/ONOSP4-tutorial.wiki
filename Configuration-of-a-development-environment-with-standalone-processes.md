@@ -89,8 +89,8 @@ Stratum bmv2 uses the bazel framework.
 
 After the building process finishes, a deb package is generated. Hence, you can either run the stratum_bmv2 switch within the docker image, or you can install it in the base Operating System. In this tutorial we follow the same approach.
 
-`# apt-get update
- # apt-get install -y --reinstall ./stratum_bmv2_deb.deb
+`# apt-get update `
+`# apt-get install -y --reinstall ./stratum_bmv2_deb.deb
  $ stratum_bmv2 \
     -chassis_config_file=/etc/stratum/chassis_config.pb.txt \
     -bmv2_log_level=debug

@@ -96,3 +96,5 @@ After the building process finishes, a deb package is generated. Hence, you can 
     -chassis_config_file=/etc/stratum/chassis_config.pb.txt \
     -bmv2_log_level=debug
 `
+
+The second command, which may be executed as regular user, is useful as a quick check to confirm the installation went well.

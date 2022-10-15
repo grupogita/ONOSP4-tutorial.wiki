@@ -91,6 +91,7 @@ After the building process finishes, a deb package is generated. Hence, you can 
 
 `# apt-get update `
 `# apt-get install -y --reinstall ./stratum_bmv2_deb.deb`
+
 `$ stratum_bmv2 \
     -chassis_config_file=/etc/stratum/chassis_config.pb.txt \
     -bmv2_log_level=debug

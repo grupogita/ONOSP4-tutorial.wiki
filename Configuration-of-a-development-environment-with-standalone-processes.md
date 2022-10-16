@@ -180,6 +180,22 @@ You can verify the onos log with the following command until you see a line cont
 
 When ONOS starts, you can access its graphical user interface at the URL http://A.B.C.D:8181/onos/ui where A.B.C.D is the IP address of the machine (either physical or virtual) where you installed ONOS.
 
+### Installing Maven
+
+Apache Maven is a tool which allows the centralized management of Software Projects. The compilation and building of ONOS applications, which are written in Java, is done by using this tool. At the time of writing this tutorial, the latest version available is 3.8.6. Hence, this is the one that we will install
+
+* Download Maven and install at a convenient location
+
+`# cd /opt; wget -t0 https://dlcdn.apache.org/maven/maven-3/3.8.6/binaries/apache-maven-3.8.6-bin.tar.gz`
+
+* Rename the installation directory to a more convenient name
+
+`# cd /opt; mv apache-maven-3.8.6 maven`
+
+* Update the PATH environmental variable, either globally or for the current user
+
+`# echo export "PATH=$PATH:/opt/maven/bin" >> /etc/environment"
+
 If you completed sucessfully these points, then your development enviroment where you will be able to integrate stratum_bmv2 p4-programmable switch with ONOS.
 
 Then, you can go to the first exercise to get familiar with the development of P4 applications integrated with ONOS.

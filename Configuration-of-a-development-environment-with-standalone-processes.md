@@ -11,7 +11,7 @@ Proceed with the usual installation procedure. You might consider to install Ope
 ### Supporting packets
 In order to compile stratum_bmv2 and p4c, some Operating Systems packets are required. Using the corresponding software installation procedure of your particular distribution, make sure that the following packets are installed:
 
-`docker.io docker-compose build-essential cmake flex bison autoconf automake libtool libgc-dev libfl-dev libgmp-dev libboost-dev libboost-iostreams-dev pkg-config`
+`docker.io docker-compose build-essential cmake flex bison autoconf automake libtool libgc-dev libfl-dev libgmp-dev libboost-dev libboost-iostreams-dev pkg-config mininet`
 
 Although this development environment is not intended to be based on docker images, there are two particular cases which at the time of writing this tutorial still rely on this approach. See below the further explanation.
 
@@ -26,11 +26,17 @@ protobuf library is a prerequisite to build p4c. For this tutorial, we specifica
 
 * Update the code:
 
-`$ cd protobuf; git submodule update --init --recursive`
+```
+$ cd protobuf 
+$ git submodule update --init --recursive
+```
 
 * Configure the sources:
 
-`$ ./autogen.sh; ./configure`
+```
+$ ./autogen.sh 
+$ ./configure
+```
 
 * Compile:
 
@@ -60,7 +66,11 @@ After installing protobuf, proceed to install the P4 compiler. This installation
 
 * Configure the sources
 
-` $ make build; cd build; cmake ..`
+``` 
+$ make build 
+$ cd build 
+$ cmake ..
+```
 
 * Compile:
 
@@ -89,7 +99,10 @@ Note: $USER is an environment variable which contains the username of your curre
 
 * Init and execute the development environment
 
-`$ cd stratum; ./setup_dev_env.sh`
+```
+$ cd stratum 
+$ ./setup_dev_env.sh
+```
 
 This procedure inits a docker image where the compilation of stratum bmv2 is performed. Just wait for the completion of this step. When completing, you will be within the environment of the docker image where the compilation will be performed.
 
@@ -109,15 +122,18 @@ The stratum directory is a directory of the base Operating System which is mount
 
 After performing the copy, exit from the docker image and return to the base operating system. Then, proceed to install the deb package which was previously built.
 
-`# apt-get update `
-`# apt-get install -y --reinstall ./stratum_bmv2_deb.deb`
+```
+# apt-get update 
+# apt-get install -y --reinstall ./stratum_bmv2_deb.deb
+```
 
 After installing the deb package, you can try to run stratum_bmv2 switch to check whether it was sucessfully installed. Try the following command:
 
-`$ stratum_bmv2 \
+```
+$ stratum_bmv2 \
     -chassis_config_file=/etc/stratum/chassis_config.pb.txt \
     -bmv2_log_level=debug
-`
+```
 
 Some errors might appear related to the add of interfaces. However, if you see a line with the content: "Stratum external facing services are listening to 0.0.0.0:9339 ... " then it means that stratum_bmv2 switch was sucessfully installed
 
@@ -135,21 +151,28 @@ The final step to complete the configuration of your development environment is 
 
 * Define system wide environmental variables associated to Java (JDK_HOME and JRE_HOME)
 
-`# cat >> /etc/environment <<EOL
+```
+# cat >> /etc/environment <<EOL
 JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64
 JRE_HOME=/usr/lib/jvm/java-11-openjdk-amd64/jre
 EOL
-`
+```
 
 * Download the ONOS installer
 
 At the time of writing this tutorial, the latest stable version is 2.7.0. To download this version, use the following command
 
-`# cd /opt; wget -t0 https://repo1.maven.org/maven2/org/onosproject/onos-releases/2.7.0/onos-2.7.0.tar.gz`
+```
+# cd /opt 
+# wget -t0 https://repo1.maven.org/maven2/org/onosproject/onos-releases/2.7.0/onos-2.7.0.tar.gz
+```
 
 * Unpack the sources, rename the directory to a more convenient name and fix the permissions
 
-`# tar xvf onos-2.7.0.tar.gz; mv onos-2.7.0 onos; chown -R sdn onos`
+```
+# tar xvf onos-2.7.0.tar.gz
+# mv onos-2.7.0 onos; chown -R sdn onos
+```
 
 * Copy the init script of onos to the system location
 
@@ -161,14 +184,19 @@ At the time of writing this tutorial, the latest stable version is 2.7.0. To dow
 
 * Reload the system daemon and enable the onos service
 
-`# systemctl daemon-reload; systemctl enable onos`
+```
+# systemctl daemon-reload
+# systemctl enable onos
+```
 
 * Create an options file for ONOS
 
-`# cat >> /opt/onos/options <<EOL
+```
+# cat >> /opt/onos/options <<EOL
 ONOS_USER=sdn
 ONOS_APPS=
-EOL`
+EOL
+```
 
 At this point, you can start ONOS and verify that the installation was correct.
 
@@ -186,11 +214,17 @@ Apache Maven is a tool which allows the centralized management of Software Proje
 
 * Download Maven and install at a convenient location
 
-`# cd /opt; wget -t0 https://dlcdn.apache.org/maven/maven-3/3.8.6/binaries/apache-maven-3.8.6-bin.tar.gz`
+```
+# cd /opt
+# wget -t0 https://dlcdn.apache.org/maven/maven-3/3.8.6/binaries/apache-maven-3.8.6-bin.tar.gz
+```
 
 * Rename the installation directory to a more convenient name
 
-`# cd /opt; mv apache-maven-3.8.6 maven`
+```
+# cd /opt
+# mv apache-maven-3.8.6 maven
+```
 
 * Update the PATH environmental variable, either globally or for the current user
 
@@ -199,5 +233,3 @@ Apache Maven is a tool which allows the centralized management of Software Proje
 If you completed sucessfully these points, then your development enviroment where you will be able to integrate stratum_bmv2 p4-programmable switch with ONOS.
 
 Then, you can go to the first exercise to get familiar with the development of P4 applications integrated with ONOS.
-
-

@@ -60,4 +60,4 @@ Before starting with the proposed exercises, and as a final setup step of the de
 Information about the containers involved in this tutorial can be found in [Docker dependencies](https://github.com/grupogita/ONOSP4-tutorial/wiki/Docker-dependencies). 
 > NOTE: The command `make deps` does not pull the _`PTF tests for ONOS fabric.p4`_ container. However this container is already in the repository.
 
- * [Exercise 1: First approach to the P4 development process](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-Approach-to-the-platform)
+ * [Exercise 1: First approach to the P4 development process](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-First-approach-to-the-P4-development-process)

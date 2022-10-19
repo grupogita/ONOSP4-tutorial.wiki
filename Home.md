@@ -9,11 +9,17 @@ In addition to this setup which follows a line similar to the one used in other 
 
 * [Configuration of a development environment with standalone processes](https://github.com/grupogita/ONOSP4-tutorial/wiki/Configuration-of-a-development-environment-with-standalone-processes)
 
-### Exercises
+### Exercises (Basic environment)
 We have developed a set of exercises which allow to get familiar with P4 programming environment. Keep in touch for new challenges and exercises
 
   * [Exercise 1: First approach to the P4 development process](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-First-approach-to-the-P4-development-process)
   * [Exercise 2: A Switch with a built in ARP responder](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-2:-A-Switch-with-a-built-in-ARP-responder)
+
+### Exercises (Advanced environment)
+
+Considering our alternate environment, we have created also a set of exercises where it is expected that you make more steps, including the programming of ONOS applications in addition to the P4 programming itself.
+
+[Exercse 2.0: A switch with autonomous ARP responder](https://github.com/grupogita/ONOSP4-tutorial/tree/main/Exercise%202.0)
 
 ### Credits
 Some parts of this tutorial are based on ideas contained in the [NG-SDN Tutorial](https://github.com/opennetworkinglab/ngsdn-tutorial)

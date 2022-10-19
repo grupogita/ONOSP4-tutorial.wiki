@@ -4,6 +4,9 @@
 * [Docker dependencies](https://github.com/grupogita/ONOSP4-tutorial/wiki/Docker-dependencies)
 * [Configuration of a development environment with standalone processes](https://github.com/grupogita/ONOSP4-tutorial/wiki/Configuration-of-a-development-environment-with-standalone-processes)
 
-* **Exercises**
+* **Exercises (Basic Environment)**
   * [Exercise 1: First approach to the P4 development process](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-First-approach-to-the-P4-development-process)
   * [Exercise 2: A Switch with a built in ARP responder](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-2:-A-Switch-with-a-built-in-ARP-responder)
+
+* **Exercises (Advanced Environment)**
+  * [Exercise 2.0: A Switch with autonomous ARP responder](https://github.com/grupogita/ONOSP4-tutorial/tree/main/Exercise%202.0)

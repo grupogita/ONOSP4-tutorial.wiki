@@ -67,7 +67,7 @@ After installing protobuf, proceed to install the P4 compiler. This installation
 * Configure the sources
 
 ``` 
-$ make build 
+$ mkdir build 
 $ cd build 
 $ cmake ..
 ```

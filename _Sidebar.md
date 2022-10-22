@@ -9,4 +9,4 @@
   * [Exercise 2: A Switch with a built in ARP responder](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-2:-A-Switch-with-a-built-in-ARP-responder)
 
 * **Exercises (Advanced Environment)**
-  * [Exercise 2.0: A Switch with autonomous ARP responder](https://github.com/grupogita/ONOSP4-tutorial/tree/main/Exercise%202.0)
+  * [Exercise 2.1: A Switch with autonomous ARP responder](https://github.com/grupogita/ONOSP4-tutorial/blob/main/Exercise-2.1/readme.md)

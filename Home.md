@@ -1,11 +1,13 @@
 Welcome to the ONOSP4-tutorial wiki!
 
-[The Research Group in Applied Telecommunications (GITA by its acronym in spanish)](https://gita.udea.edu.co/) from [Universidad de Antioquia](http://www.udea.edu.co) presents the process of deploying a test environment to execute different tutorial exercises aiming at the familiarization and understanding of the [P4 programming](http://www.p4.org) environment. In this process, we integrate mininet as network simulation platform, a software switch programmable via P4 and the ONOS SDN Controller. In these exercises, the reader will get familiar with the basic elements of P4-programmable switches, its architecture, and the process of implementing basic operations.
+[The Research Group in Applied Telecommunications (GITA by its acronym in spanish)](https://gita.udea.edu.co/) from [Universidad de Antioquia](http://www.udea.edu.co) presents the process of deploying a test environment to execute different tutorial exercises aiming at the familiarization and understanding of the [P4 programming](http://www.p4.org) environment. In this process, we integrate mininet as network simulation platform, a software switch programmable via P4 and the ONOS SDN Controller. 
+
+We provide a set of exercises which will contribute to the reader for getting familiar with the basic elements of P4-programmable switches, their architecture, and the process of implementing basic operations leveraging these devices.
 
 * [Configuration and deployment of the test environment](https://github.com/grupogita/ONOSP4-tutorial/wiki/ONOS-and-P4:-TUTORIAL)
 * [Docker dependencies](https://github.com/grupogita/ONOSP4-tutorial/wiki/Docker-dependencies)
 
-In addition to this setup which follows a line similar to the one used in other tutorials, with an environment based on docker containers, we also provide a guide for the full configuration of an environment with mininet and stratum_bmv2 switch running as operating systems and integrated with ONOS
+In addition to this setup which follows a line similar to the one used in other tutorials, with an environment based on docker containers, we also provide a guide for the full configuration of an environment with mininet and stratum_bmv2 switch running as operating system processes and integrated with ONOS
 
 * [Configuration of a development environment with standalone processes](https://github.com/grupogita/ONOSP4-tutorial/wiki/Configuration-of-a-development-environment-with-standalone-processes)
 
@@ -17,7 +19,7 @@ We have developed a set of exercises which allow to get familiar with P4 program
 
 ### Exercises (Advanced environment)
 
-Considering our alternate environment, we have created also a set of exercises where it is expected that you make more steps, including the programming of ONOS applications in addition to the P4 programming itself.
+Considering our alternate environment, we have created also a set of advanced exercises where it is expected that you make more steps, including the programming of ONOS applications in addition to the P4 programming itself.
 
 * [Exercise 2.0: A switch with autonomous ARP responder](https://github.com/grupogita/ONOSP4-tutorial/tree/main/Exercise%202.0)
 
@@ -28,5 +30,6 @@ This work has been developed by several members of the GITA research group:
 
 * Santiago Taborda (santiago.tabordae@udea.edu.co)
 * Natalia Pérez (natalia.perezp@udea.edu.co)
+* Jaime Vergara (jalberto.vergara@udea.edu.co)
 * Christian Garzón (christianc.garzon@udea.edu.co)
 * Sergio Gutiérrez (saguti@unal.edu.co)

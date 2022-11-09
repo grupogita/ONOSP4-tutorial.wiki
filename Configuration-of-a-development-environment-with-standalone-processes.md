@@ -2,6 +2,8 @@ As an alternative to the approach based on docker containers, and aiming at prov
 
 As first step, you must install a base Operating System. Although any linux distribution should work, for this tutorial we indicate Ubuntu Server 20.04, where we have tested all the commands and procedures indicated. This Operating System installation, either physical or virtual machine, must have at least 30GB of free hard disk, 4GB of RAM memory and 2 CPU cores.
 
+Note 0: For convenience, you might want to download this [Virtual Machine Image](https://drive.google.com/file/d/1wLUGJE0Pj5AIxhE8H8WciocLXlQlU6EN/view?usp=sharing) which has all the components preinstalled. It is based on Ubuntu Server 20.04.
+
 Note 1: If installing a virtual machine, it is recommended to create two network interfaces: A NAT interface for external communication and a host-only interface to access the instance for management and interaction.
 
 Note 2: If installing Ubuntu Server, keep in mind that it uses by default logical volumes for disk layout. The root filesystem is created in a logical volume called _ubuntu-lv_ which, regardless the disk capacity, is configured with a size of 14GB. In order to avoid issues associated to disk space exhaustion when installing and configuring components, it is recommended to configure at installation time this volume to use the maximum disk capacity.

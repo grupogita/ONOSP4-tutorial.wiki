@@ -1,8 +1,8 @@
-As an alternative to the approach based on docker containers, and aiming at providing an environment where the developer has a more complete control of the elements forming the infraestructure (i.e. ONOS Controller, Mininet and stratum_bmv2 switches), we present the following procedure to configure a development environment wih the components installed within the base Operating System.
+As an alternative to the approach based on docker containers, and aiming at providing an environment where the developer has a more complete control of the elements forming the infrastructure (i.e. ONOS Controller, Mininet and stratum_bmv2 switches), we present the following procedure to configure a development environment with the components installed within the base Operating System.
 
 As first step, you must install a base Operating System. Although any linux distribution should work, for this tutorial we indicate Ubuntu Server 20.04, where we have tested all the commands and procedures indicated. This Operating System installation, either physical or virtual machine, must have at least 30GB of free hard disk, 4GB of RAM memory and 2 CPU cores.
 
-Note 0: For convenience, you might want to download this [Virtual Machine Image](https://drive.google.com/file/d/1wLUGJE0Pj5AIxhE8H8WciocLXlQlU6EN/view?usp=sharing) which has all the components preinstalled. It is based on Ubuntu Server 20.04.
+Note 0: For convenience, you might want to download this [Virtual Machine Image](https://drive.google.com/file/d/1wLUGJE0Pj5AIxhE8H8WciocLXlQlU6EN/view?usp=sharing) which has all the components preinstalled. It is based on Ubuntu Server 20.04. Username is **p4** and password is **tutorial**. The virtual machine is equipped with two network interfaces. One is configured as NAT interface in order to provide Internet Connectivity. The second one is connected to the internal network of the virtualization software (In the case of VirtualBox, this is a host-only adapter), and it is configured to receive an IP address via DHCP. This interface is used for the management of the virtual machine. Please follow the particular procedures of your virtualization software for the deployment of the virtual machine on your particular environment.
 
 Note 1: If installing a virtual machine, it is recommended to create two network interfaces: A NAT interface for external communication and a host-only interface to access the instance for management and interaction.
 
@@ -17,7 +17,7 @@ In order to compile stratum_bmv2 and p4c, some Operating Systems packets are req
 
 Although this development environment is not intended to be based on docker images, there are two particular cases which at the time of writing this tutorial still rely on this approach. See below the further explanation.
 
-Note: The prompt indicates what privileges you require to execute the comand. **$** means that the command may be executed as regular user. **#** means that the commands needs to be executed with root privileges.
+Note: The prompt indicates what privileges you require to execute the command. **$** means that the command may be executed as regular user. **#** means that the commands needs to be executed with root privileges.
 
 ### Installing protobuf
 protobuf library is a prerequisite to build p4c. For this tutorial, we specifically validated the 3.18.1 version. Hence, this has to be taken into account when cloning the code from the git repository. The followings steps are required to build protobuf from source:
@@ -89,7 +89,7 @@ After installing p4c, then the stratum bmv2 switch can be installed. The install
 
 `# usermod -aG docker $USER`
 
-Note: $USER is an environment variable which contains the username of your current user. After performing this step, you need to log out and log in again.
+Note: $USER is an environment variable which contains the username of your current user. After performing this step, you need to log out and log in again. Keep in mind that if you execute the command directly as super user (e.g. you got the super user privileges by using su(1M)), you must replace $USER with the login of the non privileged user.
 
 * Clone the git repository
 
@@ -129,7 +129,7 @@ After performing the copy, exit from the docker image and return to the base ope
 # apt-get install -y --reinstall ./stratum_bmv2_deb.deb
 ```
 
-After installing the deb package, you can try to run stratum_bmv2 switch to check whether it was sucessfully installed. Try the following command:
+After installing the deb package, you can try to run stratum_bmv2 switch to check whether it was successfully installed. Try the following command:
 
 ```
 $ stratum_bmv2 \
@@ -137,7 +137,7 @@ $ stratum_bmv2 \
     -bmv2_log_level=debug
 ```
 
-Some errors might appear related to the add of interfaces. However, if you see a line with the content: "Stratum external facing services are listening to 0.0.0.0:9339 ... " then it means that stratum_bmv2 switch was sucessfully installed
+Some errors might appear related to the add of interfaces. However, if you see a line with the content: "Stratum external facing services are listening to 0.0.0.0:9339 ... " then it means that stratum_bmv2 switch was successfully installed
 
 ### Installing ONOS
 
@@ -232,6 +232,6 @@ Apache Maven is a tool which allows the centralized management of Software Proje
 
 `# echo export "PATH=$PATH:/opt/maven/bin" >> /etc/environment"
 
-If you completed sucessfully these points, then your development enviroment where you will be able to integrate stratum_bmv2 p4-programmable switch with ONOS.
+If you completed successfully these points, then your development environment where you will be able to integrate stratum_bmv2 p4-programmable switch with ONOS.
 
 Then, you can go to the first exercise to get familiar with the development of P4 applications integrated with ONOS.

@@ -11,4 +11,4 @@
 
 * **Exercises (Advanced Environment)**
   * [Exercise 2.1: A Switch with autonomous ARP responder](https://github.com/grupogita/ONOSP4-tutorial/blob/main/Exercise-2.1/readme.md)
-  * [Exercise 2.2: A Switch capable to filter unexpected TCP packets](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-2.2:-A-switch-filtering-unexpected-TCP-Packets)
+  * [Exercise 2.2: A Switch capable to filter unexpected TCP packets](<!-- https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-2.2:-A-switch-filtering-unexpected-TCP-Packets-->)

@@ -19,6 +19,18 @@ For this exercise, you will work with a very simple topology formed by two hosts
   <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Topology-with-controller.png" />
 </p>
 
+### Files you will modify
+
+For this exercise, you will have to program the switch by writing a P4 program, and you will have to modify the ONOS application that processes TCP sessions. The P4 program will be written in the sw_gita.p4 file and the ONOS application is contained in the TCPSessionManager.java file located within the app subdirectory of the code file.
+
+### Source code:
+
+Go to the [Code directory](https://github.com/grupogita/ONOSP4-tutorial/tree/main/Exercise-2.2), follow the instructions of the readme.md file and apply the modifications to the indicated files.
+
+Note: For this exercise, it is assumed you already completed the Exercise 2.1. In case you have not, take a look on the corresponding readme specially for the previous configurations you must have in ONOS.
+
+
+
 
 ### References
 

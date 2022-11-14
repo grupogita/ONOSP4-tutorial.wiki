@@ -23,7 +23,7 @@ We have developed a set of exercises which allow to get familiar with P4 program
 Considering our alternate environment, we have created also a set of advanced exercises where it is expected that you make more steps, including the programming of ONOS applications in addition to the P4 programming itself.
 
 * [Exercise 2.1: A Switch with autonomous ARP responder](https://github.com/grupogita/ONOSP4-tutorial/blob/main/Exercise-2.1/readme.md)
-* [Exercise 2.2: A Switch capable to filter unexpected TCP packets](<!-- https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-2.2:-A-switch-filtering-unexpected-TCP-Packets -->)
+* [Exercise 2.2: A Switch capable to filter unexpected TCP packets](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-2.2:-A-switch-filtering-unexpected-TCP-Packets)
 
 ### Credits
 Some parts of this tutorial are based on ideas contained in the [NG-SDN Tutorial](https://github.com/opennetworkinglab/ngsdn-tutorial)

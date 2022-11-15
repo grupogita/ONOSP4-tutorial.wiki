@@ -16,7 +16,7 @@ We have developed a set of exercises which allow to get familiar with P4 program
 
   * [Exercise 1: First approach to the P4 development process](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-First-approach-to-the-P4-development-process)
   * [Exercise 2: A Switch with a built in ARP responder](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-2:-A-Switch-with-a-built-in-ARP-responder)
-* [Exercise 3: ](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-3:)
+* Exercise 3: Timestamp management
 
 ### Exercises (Advanced environment)
 
@@ -24,6 +24,7 @@ Considering our alternate environment, we have created also a set of advanced ex
 
 * [Exercise 2.1: A Switch with autonomous ARP responder](https://github.com/grupogita/ONOSP4-tutorial/blob/main/Exercise-2.1/readme.md)
 * [Exercise 2.2: A Switch capable to filter unexpected TCP packets](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-2.2:-A-switch-filtering-unexpected-TCP-Packets)
+* Exercise 3.1: Timestamp management in order to calculate Round-Trip Time (RTT)
 
 ### Credits
 Some parts of this tutorial are based on ideas contained in the [NG-SDN Tutorial](https://github.com/opennetworkinglab/ngsdn-tutorial)

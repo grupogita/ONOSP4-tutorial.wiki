@@ -118,27 +118,37 @@ One of the ways to interact with the ONOS controller is via its REST API. This i
 1. Go to "flows: Query and program flow rules" link.
 
 <p align="center">
-  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_Flows.png" />
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise1_Flows.png" />
 </p>
 
 2. Select "flow/{deviceId}" link which will allow you to post a message to create a flow entry in a device by its ID.
+
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise1_FlOWS_DEVICEID.jpeg" />
+</p>
+
 3. In the "device Id" field, enter the switch ID. If you are not sure about this value, you can go to the "devices" section in order to find it out.
+
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise1_CURL_DEVICEID.jpeg" />
+</p>
+
 4. In the "appId" field, set the default indicator to 0.
 
 <p align="center">
-  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_CURL_APPID.png" />
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise1_CURL_APPID.jpeg" />
 </p>
 
 5. The documentation provides an example flow entry used as a reference to generate the CURL command to be used directly on the operating system shell or through a REST client such as Postman. Click on the yellow box on the right side to use the example flow.
 
 <p align="center">
-  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_CURL_CLICK.png" />
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise1_CURL_CLICK.jpeg" />
 </p>
 
 6. Click on the "Try it out" button and copy the generated segment titled "Curl".
 
 <p align="center">
-  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_CURL_TRYOUT.png" />
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise1_CURL_TRYOUT.jpeg" />
 </p>
 
 > Note: Check the Response Code value in order to verify if the invocation was sucessful. It should return a 2XX code. Otherwise, there was an error invoking the command. In this case, you have to check the Response Body and Response header fields to look for the error.
@@ -150,7 +160,7 @@ One of the ways to interact with the ONOS controller is via its REST API. This i
 3. Paste the CURL generated from the ONOS documentation and import it.
 
 <p align="center">
-  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_POSTMAN_RAWTEXT.png" />
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise1_POSTMAN_RAWTEXT.png" />
 </p>
 
 > NOTE: The process to obtain the CURL from the ONOS documentation is performed once for each switch.
@@ -160,13 +170,13 @@ From now it is possible to manipulate the device (in this case the switch initia
 The Postman authentication method must be modified in order to be able to post commands to the switch. For this purpose, in the "Authentication" section, select "Basic Auth" as the authentication method with the credentials used to access the ONOS GUI. 
 
 <p align="center">
-  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_POSTMAN_AUTH.png" />
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise1_POSTMAN_AUTH.png" />
 </p>
 
 After that, you can modify in the "body" section the desired REST command. Copy and paste the REST commands in the "flows" file and finally press the "send" button to send the REST command to the switch via the POST method.
 
 <p align="center">
-  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise1_POSTMAN_BODY.png" />
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise1_POSTMAN_BODY.png" />
 </p>
 
 > NOTE: In the flows file there are two flow structures. Differentiate them and send them one by one. That is, repeat the process of modifying the "body".

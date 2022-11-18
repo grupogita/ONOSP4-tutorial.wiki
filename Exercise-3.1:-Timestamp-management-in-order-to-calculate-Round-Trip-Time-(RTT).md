@@ -5,7 +5,7 @@ In this exercise, you will configure a mininet topology formed by two hosts and 
 
 
 <p align="center">
-  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise3_RTT.png" />
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise3_RTT.png" />
 </p>
 
 You will have to modify the following files in this exercise:
@@ -40,19 +40,19 @@ Another way to check that the topology was successfully created is to use the co
 
 Considering the approach followed in the P4 program developed in [Exercise 1: first approach to the P4 development process](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-First-approach-to-the-P4-development-process), this exercise focuses on Egress Processing and it uses a custom packet header. This modified header is based on the structure of an Ethernet header with the following field description:
 
-* Inpo: Port through which the frame enters to the Switch.
-* Egpo: Port through which the frame egresses to the Switch.
-* dsw1: Time taken by the Switch S1 to process the frame.
-* dsw2: Time taken by the Switch S2 to process the frame.
-* esw1: Time in which the frame gets out of Switch1.
-* ibsw1: Represents the time taken for the frame to enter Switch S1 once it has been sent from Switch S2.
+* ingress_port: Port through which the frame enters to the Switch.
+* egress_port: Port through which the frame egresses to the Switch.
+* process_time_sw1: Time taken by the Switch S1 to process the frame.
+* process_time_sw2: Time taken by the Switch S2 to process the frame.
+* egress_time_sw1: Time in which the frame gets out of Switch1.
+* ingress_back_time_sw1: Represents the time taken for the frame to enter Switch S1 once it has been sent from Switch S2.
 * total: Represents the communication time (processing time in each Switch plus channel time).
 * th: Refers to the RTT concept
 
 In order to complete this exercise, you have to modify the file "main.p4". The instructions can be found in the file with the comment code _”TO-DO”_. The objective is to use logic statements to identify which Switch is processing the frame and calculate the time metrics to assign them to the total and the header fields. 
 
 <p align="center">
-  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Excercise3_timestamp.png" />
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise3_timestamp.png" />
 </p>
 
 > NOTE: Use the above image as support for the resolution of the requested TO-DO.

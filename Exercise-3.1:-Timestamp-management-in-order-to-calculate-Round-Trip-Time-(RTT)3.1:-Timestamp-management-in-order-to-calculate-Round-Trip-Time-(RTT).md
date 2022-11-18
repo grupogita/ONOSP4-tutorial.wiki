@@ -9,9 +9,9 @@ In this exercise, you will configure a mininet topology formed by two hosts and 
 </p>
 
 You will have to modify the following files in this exercise:
-* topo.py located on the path ONOSP4-tutorial/mininet/topo.py
-* main.p4 located on the path ONOSP4-tutorial/p4src/main.p4
-* flows file located on the path ONOSP4-tutorial/p4src/flows
+* topo.py located on the path ONOSP4-tutorial/
+* main.p4 located on the path ONOSP4-tutorial/
+* flows file located on the path ONOSP4-tutorial/
 
 ### Topology and Mininet
 

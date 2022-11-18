@@ -1,0 +1,47 @@
+The objective of this exercise is to successfully calculate the processing time of a switch by using timestamps in the P4 program and to identify to what extent the network parameters defined from the mininet topology affect the calculated time metric. You will use timestamps and programming logic to modify the P4 file to calculate the processing time of a neighbor switch.
+
+You will have to modify the following files in this exercise:
+
+* topo.py located on the path ONOSP4-tutorial/
+* main.p4 located on the path ONOSP4-tutorial/
+* flows file located on the path ONOSP4-tutorial/
+
+### Topology and Mininet
+
+The exercise requires the creation of links between host H1 and Switch S1, host H2 and Switch S2 and between Switches S1 and S2. The following diagram shows the resulting topology:
+
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Topology_3.png" />
+</p>
+
+The first task to be performed is to edit the "topo.py" file applying the knowledge acquired so far to build the topology illustrated above. Note that you will have to repeatedly change the channel bandwidth parameters in order to demonstrate their effect on the timing metric once the exercise is completed.
+
+After performing the previous step, you can check the topology was created correctly using the following commands:
+* `make app-build`
+* `make start`
+* `make mn-log`
+
+At the end of the last command, the CLI output is expected to look like the following code block:
+~~~
+~~~
+
+Another way to check that the topology was successfully created is to use the command `make mn-cli` to access the mininet CLI. Then, you can use the `net` command to visualize the topology currently deployed on Mininet. You should see a CLI output similar to the following code block:
+~~~
+~~~
+
+### P4 program
+
+Considering the approach followed in the P4 program developed in [Exercise 1: first approach to the P4 development process](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-First-approach-to-the-P4-development-process), this exercise focuses on Egress Processing and it uses a custom packet header. This modified header is based on the structure of an Ethernet header with the following field description:
+
+* ingress_port: Port through which the frame enters to the Switch.
+* egress_port: Port through which the frame egresses to the Switch.
+* process_time_sw1: Time taken by the Switch S1 to process the frame.
+* process_time_sw2: Time taken by the Switch S2 to process the frame.
+
+In order to complete this exercise, you have to modify the file "main.p4". The instructions can be found in the file with the comment code _”TO-DO”_. The objective is to use logic statements to identify which Switch is processing the frame and calculate the time metrics to assign them to the `process_time_sw1` and `process_time_sw2` header fields. 
+
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise3_1_timestamp.png" />
+</p>
+
+> NOTE: Use the above image as support for the resolution of the requested TO-DO.

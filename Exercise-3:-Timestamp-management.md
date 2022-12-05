@@ -1,4 +1,6 @@
-The objective of this exercise is to successfully calculate the processing time of a switch by using timestamps in the P4 program and to identify to what extent the network parameters defined from the mininet topology affect the calculated time metric. You will use timestamps and programming logic to modify the P4 file to calculate the processing time of a neighbor switch.
+In P4, metadata is defined as data generated during the execution of a program, which can be used to store information of interest associated with controller packet-in and packet-out such as the port of the data plane and the timestamp at which the packet was received [1][2].
+
+The objective of this exercise is to successfully calculate the processing time of a switch by using metadata and timestamps in the P4 program and to identify to what extent the network parameters defined from the mininet topology affect the calculated time metric. You will use metadata, timestamps and programming logic to modify the P4 file to calculate the processing time of a neighbor switch.
 
 You will have to modify the following files in this exercise:
 
@@ -45,3 +47,9 @@ In order to complete this exercise, you have to modify the file "main.p4". The i
 </p>
 
 > NOTE: Use the above image as support for the resolution of the requested TO-DO.
+
+### References
+
+[1] The P4 Language Consortium. $P4_{16}$ Language Specification version 1.2.3.
+
+[2] The P4.org API Working Group. P4Runtime Specification version 1.3.0. 

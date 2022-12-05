@@ -77,6 +77,7 @@ The log message will appear within the switch log file, which by default, is loc
 * Log level of the switch, which by default is INFO would only display the messages generated with the log_msg function. For messages generated with dummy tables, log level needs to be increased to at least DEBUG in the mininet topology file, when instantiating the switch.
 * Generation of log files should be used only during development, and it should be disabled when executing experiments or simulations.
 * If switch is left running during a long time, specially with log level set to DEBUG or TRACE, you must be aware of avoding a disk filling.
+* Numerical values are presented as HEX values.
 
 Across the exercises of this tutorial, you might find some useful examples of debugging. You can take these examples as starting point in order to create your own configurations.
  

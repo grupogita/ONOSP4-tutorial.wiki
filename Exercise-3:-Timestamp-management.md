@@ -48,12 +48,11 @@ Another way to check that the topology was successfully created is to use the co
 ~~~ 
 1 *** Attaching to Mininet CLI...
 2 *** To detach press Ctrl-D (Mininet will keep running)
-4 mininet> net
-5 h1 h1-eth0: s1-eth1
-6 h2 h2-eth0: s1-eth2
-7 s1 lo: s1-eth1:h1-eth0
-8 s2 lo: s2-eth1:h2-eth0
-9 mininet>
+3 mininet> net
+4 h1 h1-eth0: s1-eth1
+5 h2 h2-eth0: s1-eth2
+6 s1 lo: s1-eth1:h1-eth0
+7 s2 lo: s2-eth1:h2-eth0
 ~~~ 
 
 ### P4 program

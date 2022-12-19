@@ -25,11 +25,36 @@ After performing the previous step, you can check the topology was created corre
 
 At the end of the last command, the CLI output is expected to look like the following code block:
 ~~~
-~~~
+1  docker logs -f mininet
+2  *** Error setting resource limits. Mininet's performance may be affected
+3  *** Creating network
+4  *** Adding hosts:
+5  h1 h2
+6  *** Adding switches:
+7  s1 s2
+8  *** Adding links:
+9  (s1, h1) (s2, h2)
+10 *** Configuring hosts
+11 h1 h2
+12 *** Starting controller
+13
+14 *** Starting 1 switches
+15 s1 stratum_bmv2 @ 50001
+16 s2 stratum_bmv2 @ 50002
+17 *** Starting CLI
+~~~ 
 
 Another way to check that the topology was successfully created is to use the command `make mn-cli` to access the mininet CLI. Then, you can use the `net` command to visualize the topology currently deployed on Mininet. You should see a CLI output similar to the following code block:
-~~~
-~~~
+~~~ 
+1 *** Attaching to Mininet CLI...
+2 *** To detach press Ctrl-D (Mininet will keep running)
+4 mininet> net
+5 h1 h1-eth0: s1-eth1
+6 h2 h2-eth0: s1-eth2
+7 s1 lo: s1-eth1:h1-eth0
+8 s2 lo: s2-eth1:h2-eth0
+9 mininet>
+~~~ 
 
 ### P4 program
 

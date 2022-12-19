@@ -51,12 +51,11 @@ Another way to check that the topology was successfully created is to use the co
 ~~~ 
 1 *** Attaching to Mininet CLI...
 2 *** To detach press Ctrl-D (Mininet will keep running)
-3 *WARNING: The NGSDN_TOPO_PY variable is not set. Defaulting to a blank string.
-4 mininet> net
-5 h1 h1-eth0: s1-eth1
-6 h2 h2-eth0: s1-eth2
-7 s1 1o: s1-eth1:h1-eth0 s1-eth2:h2-eth0
-8 mininet>
+3 mininet> net
+4 h1 h1-eth0: s1-eth1
+5 h2 h2-eth0: s1-eth2
+6 s1 lo: s1-eth1:h1-eth0
+7 mininet>
 ~~~ 
 
 > NOTE: At this point, the ping between h1 and h2 is not successful since the switch behavior has not been defined yet (i.e. The switch has not been programmed via the P4 Program).

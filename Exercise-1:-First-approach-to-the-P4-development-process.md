@@ -55,7 +55,6 @@ Another way to check that the topology was successfully created is to use the co
 4 h1 h1-eth0: s1-eth1
 5 h2 h2-eth0: s1-eth2
 6 s1 lo: s1-eth1:h1-eth0
-7 mininet>
 ~~~ 
 
 > NOTE: At this point, the ping between h1 and h2 is not successful since the switch behavior has not been defined yet (i.e. The switch has not been programmed via the P4 Program).

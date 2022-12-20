@@ -4,9 +4,9 @@ The objective of this exercise is to successfully calculate the processing time 
 
 You will have to modify the following files in this exercise:
 
-* topo.py located on the path ONOSP4-tutorial/
-* main.p4 located on the path ONOSP4-tutorial/
-* flows file located on the path ONOSP4-tutorial/
+* topo.py located on the path ONOSP4-tutorial/Exercise-3/mininet/topo.py
+* main.p4 located on the path ONOSP4-tutorial/Exercise-3/p4src/main.p4
+* flows file located on the path ONOSP4-tutorial/Exercise-3/p4src/flows
 
 ### Topology and Mininet
 

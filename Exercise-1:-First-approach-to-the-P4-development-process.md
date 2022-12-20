@@ -1,9 +1,9 @@
 This exercise provides a first approach to the P4 development process. In this exercise, you will configure a very basic topology in mininet, formed by two hosts and a software switch programmable with P4. The goal of this exercise is enabling the sucessful execution of the ping command between the two hosts. You will also adjust some parameters of the mininet topology.
 
 You will have to modify the following files in this exercise:
-* topo.py located on the path ONOSP4-tutorial/mininet/topo.py
-* main.p4 located on the path ONOSP4-tutorial/p4src/main.p4
-* flows file located on the path ONOSP4-tutorial/p4src/flows
+* topo.py located on the path ONOSP4-tutorial/Exercise-1/mininet/topo.py
+* main.p4 located on the path ONOSP4-tutorial/Exercise-1/p4src/main.p4
+* flows file located on the path ONOSP4-tutorial/Exercise-1/p4src/flows
 
 ### Topology and Mininet
 The exercise requires the creation of two links between two devices (H1 - H2) and one switch (SW). The following diagram shows the resulting topology:

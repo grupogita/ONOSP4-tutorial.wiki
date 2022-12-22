@@ -70,4 +70,5 @@ Another way to check that the topology was successfully created is to use the co
 ### References
 
 [1] Cisco Support. Configuring VLANs. VLANs Overview. 
+
 [2] CHOKSHI, Rajul; YU, Chansu. Study on VLAN in Wireless Networks. Technical Report, 2007.

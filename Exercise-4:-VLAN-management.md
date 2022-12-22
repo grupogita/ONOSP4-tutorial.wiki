@@ -1,3 +1,13 @@
+A VLAN (Virtual Local Area Network) is a logical segmentation of a network that allows end devices to be grouped together based on their function or application, without regard to their physical location. VLANs operate like physical LANs, with the ability to transmit unicast, broadcast, and multicast packets, but they offer the added flexibility of grouping end stations together even if they are not physically located on the same LAN segment [1].
+
+The switch creates a VLAN by assigning some interfaces to one VLAN and others to different VLANs. This allows the switch to segment the connected devices into multiple broadcast domains, rather than treating all interfaces as being in the same broadcast domain as it would without VLANs [2]. Any switch port can belong to a VLAN, and packets are forwarded and flooded only to end stations within that VLAN. Each VLAN is considered a separate logical network, and packets destined for stations that do not belong to the VLAN must be forwarded through a router. [1] 
+
+The following figure illustrates how VLANs can be used to segment a network into logical subnetworks:
+
+[Insert Image Here]
+
+In summary, VLANs allow for the logical segmentation of a network into smaller, more manageable subnetworks, or to separate different types of network traffic. The use of VLANs allows for better network management and security, as it allows administrators to control which devices can communicate with each other and to segment different types of network traffic.
+
 The objective of this exercise is to implement two VLANS for the purpose of logically splitting two network segments each composed of two end devices (hosts). You will apply the concepts of the VLANS traffic handling process into the programming logic in order to modify the P4 file and enable successful communication between end devices that are part of the same logical network segment.
 
 You will have to modify the following files in this exercise:
@@ -59,4 +69,5 @@ Another way to check that the topology was successfully created is to use the co
 
 ### References
 
-[1] 
+[1] Cisco Support. Configuring VLANs. VLANs Overview. 
+[2] CHOKSHI, Rajul; YU, Chansu. Study on VLAN in Wireless Networks. Technical Report, 2007.

@@ -64,7 +64,10 @@ After installing protobuf, proceed to install the P4 compiler. This installation
 
 * Update the code: 
 
-`$ git submodule update --init --recursive`
+```
+$ cd p4c
+$ git submodule update --init --recursive`
+```
 
 * Configure the sources
 

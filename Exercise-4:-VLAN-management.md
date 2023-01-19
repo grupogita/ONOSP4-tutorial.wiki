@@ -4,7 +4,9 @@ The switch creates a VLAN by assigning some interfaces to one VLAN and others to
 
 The following figure illustrates how VLANs can be used to segment a network into logical subnetworks:
 
-[Insert Image Here]
+<p align="center">
+  <img src="https://github.com/grupogita/ONOSP4-tutorial/blob/main/wiki-images/Exercise4_VLAN_DEFINITION.png" />
+</p>
 
 In summary, VLANs allow for the logical segmentation of a network into smaller, more manageable subnetworks, or to separate different types of network traffic. The use of VLANs allows for better network management and security, as it allows administrators to control which devices can communicate with each other and to segment different types of network traffic.
 

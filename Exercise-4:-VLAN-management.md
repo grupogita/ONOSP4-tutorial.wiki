@@ -1,6 +1,6 @@
 A VLAN (Virtual Local Area Network) is a logical segmentation of a network that allows end devices to be grouped together based on their function or application, without regard to their physical location. VLANs operate like physical LANs, with the ability to transmit unicast, broadcast, and multicast packets, but they offer the added flexibility of grouping end stations together even if they are not physically located on the same LAN segment [1].
 
-The switch creates a VLAN by assigning some interfaces to one VLAN and others to different VLANs. This allows the switch to segment the connected devices into multiple broadcast domains, rather than treating all interfaces as being in the same broadcast domain as it would without VLANs [2]. Any switch port can belong to a VLAN, and packets are forwarded and flooded only to end stations within that VLAN. Each VLAN is considered a separate logical network, and packets destined for stations that do not belong to the VLAN must be forwarded through a router. [1] 
+The switch creates a VLAN by assigning some interfaces to one VLAN and others to different VLANs. This allows the switch to segment the connected devices into multiple broadcast domains, rather than treating all interfaces as being in the same broadcast domain as it would without VLANs [2]. Any switch port can belong to a VLAN, and packets are forwarded and flooded only to end stations within that VLAN. Each VLAN is considered a separate logical network, and packets destined for stations that do not belong to the VLAN must be forwarded through a router [1].  
 
 The following figure illustrates how VLANs can be used to segment a network into logical subnetworks:
 
@@ -68,9 +68,20 @@ Another way to check that the topology was successfully created is to use the co
 ~~~ 
 
 ### P4 program
+The tagging process in VLAN is the method of identifying and separating network traffic based on VLAN membership. In this process, a 4-byte tag field is inserted in the original Ethernet frame between the Source Address and Type-Length fields in compliance with the 802.1Q VLAN standard [3]. A VLAN-enabled port is categorized as either tagged (trunk) or untagged (access). A tagged port is used to pass traffic for multiple VLANs, while an untagged port is used to accept traffic for only one VLAN, trunk ports generally link switches, while access ports link to end devices [4].
+
+In the VLAN tagging operation, a switch tags incoming untagged Ethernet frames with the default VLAN ID tag number (PVID) and either tags or untags outgoing frames based on the port's VLAN configuration [5]. When a frame enters a switch port, it is tagged with the PVID of the port and sent through the network using L2 Ethernet and VLAN-based routing. Upon reaching the destination host, the frame is untagged and can be easily processed by the communication library [5].
+
+This exercise focuses on the application of the tagging and untagging concept explained above and to complete it you have to modify the file "main.p4". The instructions can be found in the file with the comment code _”TO-DO”_.
 
 ### References
 
 [1] Cisco Support. Configuring VLANs. VLANs Overview. 
 
 [2] CHOKSHI, Rajul; YU, Chansu. Study on VLAN in Wireless Networks. Technical Report, 2007.
+
+[3] Hewlett Packard Enterprise. Aruba 5400 zl switch series - ieee 802.1q tagging and virtual lans explained.
+
+[4] Cisco Meraki. Fundamentals of 802.1q vlan tagging.
+
+[5] T. Otsuka, M. Koibuchi, T. Kudoh and H. Amano, "Switch-tagged VLAN Routing Methodology for PC Clusters with Ethernet," 2006 International Conference on Parallel Processing (ICPP'06), Columbus, OH, USA, 2006, pp. 479-486, doi: 10.1109/ICPP.2006.67. 

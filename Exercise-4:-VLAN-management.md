@@ -74,6 +74,25 @@ In the VLAN tagging operation, a switch tags incoming untagged Ethernet frames w
 
 This exercise focuses on the application of the tagging and untagging concept explained above and to complete it you have to modify the file "main.p4". The instructions can be found in the file with the comment code _”TO-DO”_.
 
+### Flows and successful PING
+
+When the `make start` command was executed after performing the changes indicated in the _”TO-DO”_ comments of the topo.py file, the modification of the P4 program had not been performed. After performing the corresponding modifications to the main.p4 file, run the following commands:
+* `make stop`
+* `make app-build`
+* `make start`
+* `make app-reload`
+* `make netcfg`
+
+In order to verify the connection between devices belonging to the same VLAN, it is necessary to modify the "flows" file located in the p4src folder, and then follow the process described in [Exercise 1: first approach to the P4 development process](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-First-approach-to-the-P4-development-process) to interact with the ONOS driver through the REST API and inject the flows in each of the switches.
+
+> REMEMBER: The "flows" file contains the structure of the REST commands that will create the entries for the action table. This file contains some "TO-DO" indicating information that must be provided when modifying the code of these commands.
+
+After modifying the "flows" file and correctly injecting the flows in each of the switches, a successful ping can be performed from the Mininet CLI using the following commands from the home CLI:
+
+* `make mn-cli`
+* `h1 ping h3`
+* `h2 ping h4`
+
 ### References
 
 [1] Cisco Support. Configuring VLANs. VLANs Overview. 

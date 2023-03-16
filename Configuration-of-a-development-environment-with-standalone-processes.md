@@ -234,7 +234,7 @@ Apache Maven is a tool which allows the centralized management of Software Proje
 
 * Update the PATH environmental variable, either globally or for the current user
 
-`# echo export "PATH=$PATH:/opt/maven/bin" >> /etc/environment"
+`# echo export "PATH=$PATH:/opt/maven/bin" >> /etc/environment"`
 
 If you completed successfully these points, then your development environment where you will be able to integrate stratum_bmv2 p4-programmable switch with ONOS.
 

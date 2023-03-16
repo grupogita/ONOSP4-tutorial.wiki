@@ -215,13 +215,14 @@ When ONOS starts, you can access its graphical user interface at the URL http://
 
 ### Installing Maven
 
-Apache Maven is a tool which allows the centralized management of Software Projects. The compilation and building of ONOS applications, which are written in Java, is done by using this tool. At the time of writing this tutorial, the latest version available is 3.8.6. Hence, this is the one that we will install
+Apache Maven is a tool which allows the centralized management of Software Projects. The compilation and building of ONOS applications, which are written in Java, is done by using this tool. At the time of writing this tutorial, the latest version available is 3.8.6. Hence, this is the one that we will install. Nevertheless, look for the latest version, download it and install it.
 
 * Download Maven and install at a convenient location
 
 ```
 # cd /opt
 # wget -t0 https://dlcdn.apache.org/maven/maven-3/3.8.6/binaries/apache-maven-3.8.6-bin.tar.gz
+# tar xvfz apache-maven-3.8.6-bin.tar.gz
 ```
 
 * Rename the installation directory to a more convenient name

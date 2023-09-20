@@ -90,6 +90,20 @@ After performing the copy, exit from the docker image and return to the base ope
 # apt-get install -y --reinstall ./stratum_bmv2_deb.deb
 ```
 
+Note: It is possible that the installation fails due to an issue related to some libraries. Proceed with the following hack:
+
+```
+# apt install libatomic1 libboost-filesystem1.74.0 libboost-program-options1.74.0 libboost-thread1.74.0 libboost-thread1.74.0 libjudydebian1 libpcap-dev
+# cd /usr/lib/x86_64-linux-gnu
+# ln -s libboost_thread.so.1.74.0 libboost_thread.so.1.67.0
+# ln -s libboost_filesystem.so.1.74.0 libboost_filesystem.so.1.67.0
+# ln -s libboost_program_options.so.1.74.0 libboost_program_options.so.1.67.0
+# ln -s libboost_system.so.1.74.0 libboost_system.so.1.67.0
+# ldconfig -v
+```
+If required, reinstall the stratum_bmv2 packet with apt --reinstall 
+
+
 After installing the deb package, you can try to run stratum_bmv2 switch to check whether it was successfully installed. Try the following command:
 
 ```
@@ -99,6 +113,8 @@ $ stratum_bmv2 \
 ```
 
 Some errors might appear related to the add of interfaces. However, if you see a line with the content: "Stratum external facing services are listening to 0.0.0.0:9339 ... " then it means that stratum_bmv2 switch was successfully installed
+
+
 
 ### ONOS
 

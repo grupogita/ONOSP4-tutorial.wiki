@@ -23,22 +23,25 @@ Note: The prompt indicates what privileges you require to execute the command. $
 
 We rely on the p4c available at repositories. Follow the following steps to install the p4c compiler
 
-`# source /etc/lsb-release
+```
+ # source /etc/lsb-release
  # echo "deb http://download.opensuse.org/repositories/home:/p4lang/xUbuntu_${DISTRIB_RELEASE}/ /" | sudo tee  
  # /etc/apt/sources.list.d/home:p4lang.list
  # curl -fsSL https://download.opensuse.org/repositories/home:p4lang/xUbuntu_${DISTRIB_RELEASE}/Release.key | gpg --dearmor | sudo 
  # tee /etc/apt/trusted.gpg.d/home_p4lang.gpg > /dev/null
  # apt-get update
- # apt install p4lang-p4c`
+ # apt install p4lang-p4c
+```
 
 ### Bazelisk: A user-friendly launcher for bazel
 
 For the compilation of stratum_bmv2 and ONOS, you must install bazel. To simplify the process, use bazelisk, at least 1.18.0.
 
-` # wget -t0 https://github.com/bazelbuild/bazelisk/releases/download/v1.18.0/bazelisk-linux-amd64
+``` 
+  # wget -t0 https://github.com/bazelbuild/bazelisk/releases/download/v1.18.0/bazelisk-linux-amd64
   # cp bazelisk-linux-amd64 /usr/local/bin
   # mv /usr/local/bin/bazelisk-linux-amd64 /usr/local/bin/bazel
-`
+```
 
 ### Installing stratum bmv2
 After installing p4c, then the stratum bmv2 switch can be installed. The installation procedure is based on the instructions contained at the [Stratum repository](https://github.com/stratum/stratum). This procedure depends on a docker image. 

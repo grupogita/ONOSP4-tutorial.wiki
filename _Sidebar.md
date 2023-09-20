@@ -2,7 +2,8 @@
 * [**HOME**](https://github.com/grupogita/ONOSP4-tutorial/wiki)
 * [Description and general information](https://github.com/grupogita/ONOSP4-tutorial/wiki/ONOS-and-P4:-TUTORIAL)
 * [Docker dependencies](https://github.com/grupogita/ONOSP4-tutorial/wiki/Docker-dependencies)
-* [Configuration of a development environment with standalone processes](https://github.com/grupogita/ONOSP4-tutorial/wiki/Configuration-of-a-development-environment-with-standalone-processes)
+* [Configuration of a development environment with standalone processes](https://github.com/grupogita/ONOSP4-tutorial/wiki/Configuration-of-a-development-environment-with-standalone-processes) [Deprecated - No longer supported]
+* [Configuration of a development environment with standalone processes (updated)](https://github.com/grupogita/ONOSP4-tutorial/wiki/Configuration-of-a-development-environment-with-standalone-processes-v2)
 * [Simple debugging procedures of P4 Programs](https://github.com/grupogita/ONOSP4-tutorial/wiki/Simple-debugging-procedures-for-P4-programming-exercises)
 
 * **Exercises (Basic Environment)**

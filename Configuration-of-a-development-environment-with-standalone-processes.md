@@ -1,3 +1,5 @@
+**Note: As of September 21st 2023, this description of the setup of a virtual machine to support the development of this tutorial is deprecated and no longer supported. Use under your own risk.**
+
 As an alternative to the approach based on docker containers, and aiming at providing an environment where the developer has a more complete control of the elements forming the infrastructure (i.e. ONOS Controller, Mininet and stratum_bmv2 switches), we present the following procedure to configure a development environment with the components installed within the base Operating System.
 
 As first step, you must install a base Operating System. Although any linux distribution should work, for this tutorial we indicate Ubuntu Server 20.04, where we have tested all the commands and procedures indicated. This Operating System installation, either physical or virtual machine, must have at least 30GB of free hard disk, 4GB of RAM memory and 2 CPU cores.

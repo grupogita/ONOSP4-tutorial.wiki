@@ -195,7 +195,7 @@ EOL
 ONOS_USER=sdn
 ONOS_APPS=
 EOL
-
+```
 
 * (Hack) Small fix in the init script of ONOS
 

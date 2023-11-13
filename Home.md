@@ -1,8 +1,8 @@
 Welcome to the ONOSP4-tutorial wiki!
 
-[The Research Group in Applied Telecommunications (GITA by its acronym in spanish)](https://gita.udea.edu.co/) from [Universidad de Antioquia](http://www.udea.edu.co) presents the process of deploying a test environment to execute different tutorial exercises aiming at the familiarization and understanding of the [P4 programming](http://www.p4.org) environment. In this process, we integrate mininet as network simulation platform, a software switch programmable via P4 and the ONOS SDN Controller. 
+[GITA Lab)](https://gita.udea.edu.co/) from [Universidad de Antioquia](http://www.udea.edu.co) presents the process of deploying a test environment to execute different tutorial exercises aiming at the familiarization and understanding of the [P4 programming](http://www.p4.org) environment. In this process, we integrate mininet as network simulation platform, a software switch programmable via P4 and the ONOS SDN Controller. 
 
-We provide a set of exercises which will contribute to the reader for getting familiar with the basic elements of P4-programmable switches, their architecture, and the process of implementing basic operations leveraging these devices.
+We provide a set of exercises which will contribute to the reader to become familiar with the basic elements of P4-programmable switches, their architecture, and the process of implementing basic operations leveraging these devices.
 
 * [Configuration and deployment of the test environment](https://github.com/grupogita/ONOSP4-tutorial/wiki/ONOS-and-P4:-TUTORIAL)
 * [Docker dependencies](https://github.com/grupogita/ONOSP4-tutorial/wiki/Docker-dependencies)

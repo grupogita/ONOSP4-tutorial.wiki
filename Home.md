@@ -17,7 +17,7 @@ We have developed a set of exercises which allow to get familiar with P4 program
   * [Exercise 1: First approach to the P4 development process](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-First-approach-to-the-P4-development-process)
   * [Exercise 2: A Switch with a built in ARP responder](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-2:-A-Switch-with-a-built-in-ARP-responder)
 * [Exercise 3: Timestamp management](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-3:-Timestamp-management)
-* Exercise 4: VLAN management
+* [Exercise 4: VLAN management](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-4:-VLAN-management)
 
 ### Exercises (Advanced environment)
 
@@ -30,10 +30,10 @@ Considering our alternate environment, we have created also a set of advanced ex
 ### Credits
 Some parts of this tutorial are based on ideas contained in the [NG-SDN Tutorial](https://github.com/opennetworkinglab/ngsdn-tutorial)
 
-This work has been developed by several members of the GITA research group:
+This work has been developed by several members of GITA Lab:
 
 * Santiago Taborda (santiago.tabordae@udea.edu.co)
 * Natalia Pérez (natalia.perezp@udea.edu.co)
 * Jaime Vergara (jalberto.vergara@udea.edu.co)
 * Christian Garzón (christianc.garzon@udea.edu.co)
-* Sergio Gutiérrez (saguti@unal.edu.co)
+* Sergio Gutiérrez (sergio.gutierrezb@udea.edu.co)

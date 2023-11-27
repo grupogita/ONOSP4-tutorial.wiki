@@ -15,7 +15,7 @@ In addition to this setup which follows a line similar to the one used in other 
 We have developed a set of exercises which allow to get familiar with P4 programming environment. Keep in touch for new challenges and exercises
 
   * [Exercise 1: First approach to the P4 development process](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-1:-First-approach-to-the-P4-development-process)
-  * [Exercise 2: A Switch with a built in ARP responder](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-2:-A-Switch-with-a-built-in-ARP-responder)
+  * [Exercise 2: A Switch with a built in ARP responder](https://github.com/grupogita/ONOSP4-tutorial/blob/main/Exercise-2/readme.md)
 * [Exercise 3: Timestamp management](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-3:-Timestamp-management)
 * [Exercise 4: VLAN management](https://github.com/grupogita/ONOSP4-tutorial/wiki/Exercise-4:-VLAN-management)
 

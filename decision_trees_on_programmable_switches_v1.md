@@ -5,13 +5,13 @@ Note: The ideas of this example are based on [1].
 ## Introduction
 
 The pipeline in reference switching architectures (e.g. PSA) includes a block of Match/Action tables. These tables define a series of matching fields, and a corresponding action to be executed whenever a matching occurs. 
-Different works in literature have proposed alternatives to leverage Match/Action tables to implement some classical Machine Learning algorithms withing programmable switches. One of these works is the paper by Xiong and Zilberman [1], which describes this implementation of Decision Trees, Support Vector Machines, K-Means and Naive-Bayes algorithms in P4-Programmable Switches. 
+Different works in literature have proposed alternatives to leverage Match/Action tables to implement some classical Machine Learning algorithms within programmable switches. One of these works is the paper by Xiong and Zilberman [1], which describes this implementation of Decision Trees, Support Vector Machines, K-Means and Naive-Bayes algorithms in P4-Programmable Switches. 
 
 In the following exercise, we will focus on the implementation of a Decision Tree based on tree basic features: The IP Protocol, the Transport Layer Source Port and the Transport Layer Destination Port. Although the specific details provided here are for Decision Trees, a similar approach can be followed for the implementation of the other algorithms. Take a look on the paper for further details.
 
 ## Data Set Generation
 
-For the development of this exercise, we used the data indicated on [2], which is actually the reference [48] of [1]. Tha date corresponds to different traffic traces obtained from an IoT network. The previously indicated features were extracted to individual files, which were lately combined to create 12 decision trees. 
+For the development of this exercise, we used the data indicated on [2], which is actually the reference [48] of [1]. That data corresponds to different traffic traces obtained from an IoT network. The previously indicated features were extracted to individual files, which were lately combined to create 12 decision trees. 
 
 ## Example: Translating a decision tree to Match/Action tables
 
@@ -45,7 +45,7 @@ If class 3 => Action 3
 If class 4 => Action 4
 ```
 
-Following the approach proposed on [1], we require three tables, one per feature, and one for the final decision process, which in tis case is the IP forwarding to a given host. Next we present the table structure for the features considered in the example:
+Following the approach proposed on [1], we require three tables, one per feature, and one for the final decision process, which in this case is the IP forwarding to a given host. Next we present the table structure for the features considered in the example:
 
 ```
 table feature1_exact{
@@ -106,7 +106,7 @@ dst = [6039, 9144, 22157];
 ```
 
 
-These are the reference values of the decision tree branches. As it can be seen, this decision tree does not include an explicit condition associated to the IP protocol feature. Hence, we can create a single rule which encompasses the values contained in the data set. For example, let us use 32 (0x20) as the max value for the rule. keep in mind that the values  in the switch tables must be expressed in hexadecimal. The rule for Table 1, would be as follows:
+These are the reference values of the decision tree branches. As it can be seen, this decision tree does not include an explicit condition associated to the IP protocol feature. Hence, we can create a single rule which encompasses the values contained in the data set. For example, let us use 32 (0x20) as the max value for the rule. keep in mind that the values in the switch tables must be expressed in hexadecimal. The rule for Table 1 would be as follows:
 
 
 | Min Val | Max Val   | Action   |  
@@ -181,20 +181,15 @@ The values for the forwarding table, using the codified values for the feature, 
 
 Consider the files defined in the Decision Tree folder of the GIT repository. There you will find the following subfolders:
 
-* trees: This subfolder contains two versions of the decision trees: L3 contains the trees with three deep levels whereas L4 contains the trees with four deepth levels. Use the version indicated by your professor.
+* trees: This subfolder contains two versions of the decision trees: L3 contains the trees with three depth levels whereas L4 contains the trees with four depth levels. Use the version indicated by your professor.
 * app: The source code of the JAVA application that must be installed into ONOS so that you can interact with the switch.
 * mininet: The mininet topology files. Customize this file as required.
 * p4src: It contains the P4 program. Please follow the TO-DO comments as indicated
-* commandFlows.sh: It is a shell script which you can use to deply the flow rules into the switch
+* commandFlows.sh: It is a shell script which you can use to deploy the flow rules into the switch
 * flows.json: It contains a template for creating the flow entries in the switch.
 * send_packets.py: It is a simple python script which you can use to generate packets from one of the hosts of your mininet topology in order to validate the operation of your scenario.
 
  
-
-
-
-
-
 
 ### References
 
